@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1117"/>
+      <stop offset="1" stop-color="#10252C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <g stroke="#2DD4BF" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 90h640M0 180h640M0 270h640"/>
+    <path d="M128 0v360M256 0v360M384 0v360M512 0v360"/>
+  </g>
+  <rect x="44" y="38" width="552" height="284" rx="18" fill="#0F1720" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <!-- Browser bar -->
+  <circle cx="72" cy="64" r="5" fill="#F87171"/>
+  <circle cx="90" cy="64" r="5" fill="#FBBF24"/>
+  <circle cx="108" cy="64" r="5" fill="#34D399"/>
+  <rect x="142" y="55" width="210" height="18" rx="9" fill="#16222E"/>
+  <text x="247" y="68" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">mathumetha-portfolio.vercel.app</text>
+  <line x1="44" y1="88" x2="596" y2="88" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <!-- Hero mockup -->
+  <rect x="74" y="114" width="128" height="20" rx="10" fill="#2DD4BF" fill-opacity="0.16" stroke="#2DD4BF" stroke-opacity="0.4"/>
+  <text x="138" y="128" text-anchor="middle" fill="#2DD4BF" font-family="monospace" font-size="9">FULL-STACK INTERN</text>
+  <text x="74" y="168" fill="#F1F5F9" font-family="Arial, sans-serif" font-size="26" font-weight="700">Mathu Metha S</text>
+  <rect x="74" y="182" width="250" height="8" rx="4" fill="#94A3B8" fill-opacity="0.5"/>
+  <rect x="74" y="198" width="210" height="8" rx="4" fill="#94A3B8" fill-opacity="0.35"/>
+  <rect x="74" y="224" width="110" height="30" rx="8" fill="url(#accent)"/>
+  <text x="129" y="243" text-anchor="middle" fill="#06211E" font-family="Arial, sans-serif" font-size="11" font-weight="700">Explore Work</text>
+  <rect x="196" y="224" width="96" height="30" rx="8" fill="#16222E" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="244" y="243" text-anchor="middle" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="11">Contact</text>
+  <!-- Right info card -->
+  <rect x="378" y="114" width="188" height="170" rx="14" fill="#14202B" stroke="#2DD4BF" stroke-opacity="0.25"/>
+  <text x="398" y="142" fill="#2DD4BF" font-family="monospace" font-size="10">STACK &amp; API</text>
+  <rect x="398" y="158" width="148" height="28" rx="7" fill="#0E1720"/>
+  <text x="410" y="176" fill="#E2E8F0" font-family="monospace" font-size="10">HTML · CSS · JS</text>
+  <rect x="398" y="196" width="148" height="28" rx="7" fill="#0E1720"/>
+  <text x="410" y="214" fill="#38BDF8" font-family="monospace" font-size="10">Node.js · Express</text>
+  <rect x="398" y="234" width="148" height="28" rx="7" fill="#0E1720"/>
+  <text x="410" y="252" fill="#34D399" font-family="monospace" font-size="10">PostgreSQL · Vercel</text>
+  <!-- Bottom bar -->
+  <rect x="74" y="274" width="276" height="22" rx="6" fill="#14202B"/>
+  <text x="86" y="289" fill="#64748B" font-family="monospace" font-size="9">GET /api/projects → 200 OK</text>
+</svg>

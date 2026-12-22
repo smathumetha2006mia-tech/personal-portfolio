@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mathu Metha S — Full-Stack Web Development Intern</title>
+  <meta name="description" content="Personal portfolio of Mathu Metha S — B.Tech CSE student at VIT University and Full-Stack Web Development Intern building apps with HTML, CSS, JavaScript, Node.js, Express, and PostgreSQL.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Portfolio Home">
+        <span class="brand-mark" id="brand-mark">MM</span>
+        <span id="brand-name">Mathu Metha S</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="/admin">Admin</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge" id="availability-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="availability-text">Open to internships, projects &amp; collaboration</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-headline">
+            Building full-stack web apps backed by <span class="hero-accent">clean logic and SQL.</span>
+          </h1>
+
+          <p class="hero-sub" id="hero-subheadline">
+            B.Tech CSE student at VIT University and Full-Stack Web Development Intern at Thiranex. Strong foundation in Python, C++, and Java, now building responsive HTML/CSS/JavaScript apps with Node.js, Express, and PostgreSQL.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="#" class="btn btn-secondary hidden" id="resume-link" target="_blank" rel="noopener noreferrer">Download CV</a>
+          </div>
+
+          <div class="social-row" id="social-links" aria-label="Social profiles"></div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Developer summary">
+          <div class="panel-header">
+            <div>
+              <div class="panel-role" id="panel-role">Full-Stack Web Development Intern</div>
+              <div class="panel-meta" id="panel-location">Tiruppur, India</div>
+            </div>
+            <span class="badge" id="panel-year">2026</span>
+          </div>
+
+          <div class="stat-list" id="hero-stats"></div>
+
+          <div class="db-pill">
+            <span>API Status</span>
+            <span id="db-status-label">Connecting…</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">
+              Served dynamically from the Express API and database. Filter by category, search by technology, or open any project for architecture highlights.
+            </p>
+          </div>
+          <a href="/admin" class="btn btn-secondary btn-sm">Manage in Admin</a>
+        </div>
+
+        <div id="api-notice" class="notice-banner hidden" role="status"></div>
+
+        <div class="toolbar">
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Filter projects by category"></div>
+
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <label for="project-search" class="sr-only">Search projects</label>
+            <input type="search" id="project-search" placeholder="Search title or tech stack…">
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2 class="section-title">Skills &amp; Stack</h2>
+            <p class="section-desc">
+              Core frontend, backend, database, and deployment skills loaded directly from the portfolio database.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- About & Experience -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Background</p>
+          <h2 class="section-title">About Me</h2>
+          <div class="about-copy" id="about-copy"></div>
+        </div>
+
+        <div>
+          <p class="eyebrow">Journey</p>
+          <h2 class="section-title">Experience &amp; Education</h2>
+          <div class="timeline" id="experience-timeline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Let&rsquo;s build something useful.</h2>
+          <p class="section-desc">
+            Send a message through the form and it will be validated by the Express backend and stored in PostgreSQL/SQLite for review inside the Admin inbox.
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-detail">
+              <div class="contact-detail-label">Email</div>
+              <div class="contact-detail-value" id="contact-email">smathumetha2006mia@gmail.com</div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-label">Location</div>
+              <div class="contact-detail-value" id="contact-location">Tiruppur, India</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-card form-grid" id="contact-form" novalidate>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Alex Rivera" required>
+            </div>
+            <div class="field">
+              <label for="contact-sender-email">Email</label>
+              <input type="email" id="contact-sender-email" name="email" placeholder="alex@company.com" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" name="subject" placeholder="Project collaboration / Hiring inquiry">
+          </div>
+
+          <div class="field">
+            <label for="contact-body">Message</label>
+            <textarea id="contact-body" name="body" placeholder="Tell me about your project, timeline, or role…" required></textarea>
+          </div>
+
+          <div id="contact-feedback" class="form-feedback hidden" role="status"></div>
+
+          <button type="submit" class="btn btn-primary" id="contact-submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div id="footer-copy">&copy; 2026 Mathu Metha S. Built with HTML, CSS, JS, Express &amp; PostgreSQL.</div>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a href="/admin">Admin Panel</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop hidden" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-media">
+        <img id="modal-image" src="/assets/projects/portfolio.svg" alt="Project preview">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      </div>
+      <div class="modal-content">
+        <div class="project-meta-row">
+          <span id="modal-category">Full-Stack</span>
+          <span id="modal-meta-right">2026 · Live</span>
+        </div>
+        <h3 class="modal-title" id="modal-title">Project Title</h3>
+        <p class="project-summary" id="modal-description"></p>
+        <div class="tag-list" id="modal-tags"></div>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/theme.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

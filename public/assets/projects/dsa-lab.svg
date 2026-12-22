@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1219"/>
+      <stop offset="1" stop-color="#182230"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect x="44" y="38" width="552" height="284" rx="18" fill="#101822" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="76" y="72" fill="#F1F5F9" font-family="Arial, sans-serif" font-size="16" font-weight="700">DSA Problem Solving Lab</text>
+  <rect x="454" y="56" width="112" height="24" rx="12" fill="#34D399" fill-opacity="0.16"/>
+  <text x="510" y="72" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="10">C++ · JAVA</text>
+  <!-- Binary tree visualization -->
+  <g stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="2">
+    <line x1="210" y1="126" x2="144" y2="184"/>
+    <line x1="210" y1="126" x2="276" y2="184"/>
+    <line x1="144" y1="184" x2="108" y2="246"/>
+    <line x1="144" y1="184" x2="180" y2="246"/>
+    <line x1="276" y1="184" x2="240" y2="246"/>
+    <line x1="276" y1="184" x2="312" y2="246"/>
+  </g>
+  <g font-family="monospace" font-size="12" font-weight="700" text-anchor="middle">
+    <circle cx="210" cy="126" r="20" fill="#13252C" stroke="#2DD4BF" stroke-width="2.5"/>
+    <text x="210" y="131" fill="#2DD4BF">50</text>
+    <circle cx="144" cy="184" r="18" fill="#162230" stroke="#38BDF8" stroke-width="2"/>
+    <text x="144" y="189" fill="#E2E8F0">30</text>
+    <circle cx="276" cy="184" r="18" fill="#162230" stroke="#38BDF8" stroke-width="2"/>
+    <text x="276" y="189" fill="#E2E8F0">70</text>
+    <circle cx="108" cy="246" r="16" fill="#15202D" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="108" y="251" fill="#CBD5E1">20</text>
+    <circle cx="180" cy="246" r="16" fill="#15202D" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="180" y="251" fill="#CBD5E1">40</text>
+    <circle cx="240" cy="246" r="16" fill="#15202D" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="240" y="251" fill="#CBD5E1">60</text>
+    <circle cx="312" cy="246" r="16" fill="#15202D" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="312" y="251" fill="#CBD5E1">80</text>
+  </g>
+  <!-- Complexity card -->
+  <rect x="364" y="108" width="202" height="176" rx="12" fill="#0B1117" stroke="#38BDF8" stroke-opacity="0.22"/>
+  <text x="384" y="136" fill="#2DD4BF" font-family="monospace" font-size="11">// COMPLEXITY</text>
+  <text x="384" y="164" fill="#E2E8F0" font-family="monospace" font-size="11">Search : O(log n)</text>
+  <text x="384" y="188" fill="#E2E8F0" font-family="monospace" font-size="11">Insert : O(log n)</text>
+  <text x="384" y="212" fill="#E2E8F0" font-family="monospace" font-size="11">Space  : O(h)</text>
+  <rect x="384" y="236" width="162" height="28" rx="7" fill="#15222E"/>
+  <text x="465" y="254" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="10">Arrays · Trees · DP</text>
+</svg>
